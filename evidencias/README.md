@@ -1,12 +1,18 @@
 # Evidências dos testes
 
-Vou organizar aqui os prints dos experimentos realizados no MySQL Workbench.
+Registros dos experimentos realizados no MySQL Workbench.
 
-Nos testes com concorrência, os registros devem mostrar as duas conexões:
+Para os testes com concorrência, identificar as conexões como:
 
 - Sessão A
 - Sessão B
 
-Também serão adicionadas evidências dos testes de bloqueio, níveis de isolamento e deadlock.
+Organizar as capturas por etapa:
 
-Os prints serão incluídos depois da execução real dos comandos.
+- Primeira transação e confirmação com COMMIT.
+- Desfazimento com ROLLBACK.
+- Consultas realizadas nas duas sessões.
+- Bloqueio de atualização do mesmo registro.
+- Testes com READ COMMITTED e REPEATABLE READ.
+- Mensagem de deadlock e consulta ao status do InnoDB.
+
